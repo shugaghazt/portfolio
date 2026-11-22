@@ -1,13 +1,12 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Truss Design for a Simple Bridge
+description: Proposed a plausible truss design for a simple pedestrian bridge along with specifications for the truss members.
 technologies:
-  - MATLAB
-  - Python
-featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+  - Paper and Pen
+featured: True   # change to true to always show this project on your home page
+image: /workspaces/portfolio/assets/images/Screenshot 2026-11-22 171243.png
+imagealt: A vehicle leaping off a bridge.
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
