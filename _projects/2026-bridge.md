@@ -18,11 +18,11 @@ in order to simplify the number of parameters I would need to optimize for.
 
 <img src="{{ 'assets/images/page1.jpg' | relative_url }}" width="600" />
 
-The second page of my work consists of drawing an diagram of the system, then using the method of joints and the method of sections to analyze the truss and find the tension in each member as a function of theta, a parameter I wanted to optimize. 
+This second page consists of drawing an diagram of the system, then using the method of joints and the method of sections to analyze the truss and find the tension in each member as a function of theta, a parameter I wanted to optimize. 
 
 <img src="{{ 'assets/images/page2.jpg' | relative_url }}" width="600" />
 
-The third page of work is my path I took to optimize theta, the material, and the cross-sectional area, taking into account axial stress and buckling critical load.
+The third page of work is the path I took to optimize theta, the material, and the cross-sectional area, taking into account axial stress and buckling critical load.
 
 <img src="{{ 'assets/images/page3.jpg' | relative_url }}" width="600" />
 
@@ -30,6 +30,14 @@ My last page is calculating the self-weight of the steel I decided to use in the
 
 <img src="{{ 'assets/images/page4.jpg' | relative_url }}" width="600" />
 
+This figure is the volume of material used as a function of theta, which encodes the height and shape of the truss. The area of the cross sectionof the beams also changes with theta so that the yield strength of steel is never crossed. The calculations can be found in the MATLAB code at the end of this page. It turns out that the value of theta that truly minimizes this function is a bridge height taller than allowed by the design constraints, but the difference in volume between the gobal minimum and my chosen value is relatively small.
+<img src="{{ 'assets/images/angle.png' | relative_url }}" width="600" />
+
+
+<img src="{{ 'assets/images/sidelength.png' | relative_url }}" width="600" />
+
+
+Below is the script that includes all the MATLAB code I used for this project.
 
 ``` matlab
 
